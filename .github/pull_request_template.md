@@ -4,7 +4,7 @@
 
 ## Changes
 
-<!-- What you changed and how you checked it works. Name the tests you ran and anything you checked by hand. Link the issue this resolves, if there is one. -->
+<!-- What structurally or functionally changed and why. Omit file-by-file or function-level code walkthroughs unless a specific detail is critical for review. Link the issue this resolves, if there is one. -->
 
 ## Follow-ups and Next Work
 
