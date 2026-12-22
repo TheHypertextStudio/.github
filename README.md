@@ -9,7 +9,7 @@ GitHub shows the files in this repository in every Hypertext Studio repository t
 | `CODE_OF_CONDUCT.md`               | The Contributor Covenant, adopted by reference, with the Studio as the enforcement contact. |
 | `SUPPORT.md`                       | Where to ask a question and what support to expect.                                         |
 | `.github/ISSUE_TEMPLATE/`          | The bug report and proposal forms, and the links shown before a new issue.                  |
-| `.github/pull_request_template.md` | The pull request outline.                                                                   |
+| `.github/pull_request_template.md` | The pull request outline, and what a reader must learn from each section.                   |
 
 ## How GitHub applies these files
 
