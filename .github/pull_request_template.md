@@ -4,7 +4,7 @@
 
 ## Changes
 
-<!-- What structurally or functionally changed and why. Omit file-by-file or function-level code walkthroughs unless a specific detail is critical for review. Link the issue this resolves, if there is one. -->
+<!-- Give each distinct change its own ### heading and at least a paragraph: what was true before, what happens now, and why. A reader must understand the whole change without opening the diff, so a large diff needs a long description. Add before and after images for visible changes, and a usage example for a new command or setting. Leave out test results. Omit file-by-file or function-level code walkthroughs unless a specific detail is critical for review. Link the issue this resolves, if there is one. -->
 
 ## Follow-ups and Next Work
 
